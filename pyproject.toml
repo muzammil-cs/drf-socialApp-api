@@ -1,0 +1,10 @@
+[tool.black]
+line-length = 120
+target-version = ['py39']
+
+[tool.isort]
+profile = "black"
+line_length = 120
+known_first_party = "users,posts,notifications"
+known_third_party = "rest_framework,django"
+default_section = "THIRDPARTY"
